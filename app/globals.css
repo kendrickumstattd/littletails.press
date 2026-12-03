@@ -108,6 +108,14 @@ a{color:inherit}
 .adventure-note p{font:17px/1.7 var(--serif);color:var(--ink);margin:0 0 14px}
 .adventure-note .adventure-callout{margin:24px 0 0;padding:14px 18px;border-top:1px dashed #c6a874;border-bottom:1px dashed #c6a874;font-style:italic;color:var(--ink-soft)}
 .adventure-callout strong{display:block;font-style:normal;font-weight:600;font-size:19px;color:var(--ink);margin-bottom:2px}
+/* Featured storybook in the "Our Adventures" panel */
+.featured-book{max-width:600px;margin:22px auto 0;text-align:center}
+.featured-book-cover{display:block;width:100%;height:auto;border:8px solid #fffaf0;box-shadow:3px 6px 16px #42342345}
+.featured-book-details{max-width:520px;margin:22px auto 0;text-wrap:pretty}
+.featured-book-series{margin:0;letter-spacing:.22em;text-transform:uppercase;font:500 12px/1.4 var(--serif);color:var(--ink-muted)}
+.featured-book h3{margin:6px 0 4px;font:500 clamp(26px,4.4vw,34px)/1.15 var(--serif);color:var(--ink)}
+.featured-book-author{margin:0 0 14px;font:italic 16px/1.5 var(--serif);color:var(--ink-soft)}
+.featured-book-details>p:last-child{margin:0;font:17px/1.7 var(--serif);color:var(--ink)}
 .privacy-copy{max-width:590px;margin:auto}
 .privacy-copy h3{font:500 22px/1.25 var(--serif);color:var(--ink);margin:30px 0 8px}
 .privacy-copy h3:first-child{margin-top:22px}

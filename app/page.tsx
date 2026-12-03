@@ -81,14 +81,24 @@ export default function Home() {
           <div className="modal-ornament" aria-hidden="true">✦ LITTLE TAILS ✦</div>
           {panel === 'adventures' && (
             <>
-              <h2 id="library-modal-title" className="modal-title modal-title-compact modal-title-oneline" tabIndex={-1}>Shhh…a little adventure is in the making!</h2>
-              <div className="adventure-note">
-                <div className="adventure-paws" aria-hidden="true">🐾</div>
-                <p>Drizzy is packing his favorite blanket, dreaming of pup cups, and getting ready for his next big adventure.</p>
-                <p>Our storybooks aren’t quite ready to curl up with just yet, but something wonderful is on its way.</p>
-                <p className="adventure-callout"><strong>Check back soon.</strong> The best little tales are worth waiting&nbsp;for.</p>
-                <p className="signoff"><strong>With love,</strong><br /><strong>Little Tails Press <span aria-hidden="true">🐾</span></strong></p>
-              </div>
+              <h2 id="library-modal-title" className="modal-title modal-title-compact" tabIndex={-1}>Our Adventures</h2>
+              <article className="featured-book">
+                <img
+                  className="featured-book-cover"
+                  src="/images/books/ski-day-for-drizzy.webp"
+                  width={1400}
+                  height={994}
+                  loading="lazy"
+                  alt="Book cover of A Ski Day for Drizzy: Drizzy the French bulldog in a cozy purple jacket stands in the snow beside a mountain cabin and a little blue car packed for a ski trip"
+                />
+                <div className="featured-book-details">
+                  <p className="featured-book-series">A Drizzy Adventure</p>
+                  <h3>A Ski Day for Drizzy</h3>
+                  <p className="featured-book-author">By Kendrick Umstattd (Drizzy’s mom)</p>
+                  <div className="adventure-paws" aria-hidden="true">🐾</div>
+                  <p>Snowy mountains, a car packed with cozy blankets, and one very excited French bulldog in his puffiest purple jacket. Join Drizzy for a wintry day full of fresh snow and little adventures.</p>
+                </div>
+              </article>
             </>
           )}
           {panel === 'privacy' && (
