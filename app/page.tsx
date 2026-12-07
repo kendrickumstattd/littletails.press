@@ -97,6 +97,14 @@ export default function Home() {
                   <p className="featured-book-author">By Kendrick Umstattd (Drizzy’s mom)</p>
                   <div className="adventure-paws" aria-hidden="true">🐾</div>
                   <p>Snowy mountains, a car packed with cozy blankets, and one very excited French bulldog in his puffiest purple jacket. Join Drizzy for a wintry day full of fresh snow and little adventures.</p>
+                  <a
+                    className="featured-book-buy"
+                    href="https://www.amazon.com/dp/B0HV45FTFG"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Find it on Amazon<span className="visually-hidden"> (opens in a new tab)</span>
+                  </a>
                 </div>
               </article>
             </>
